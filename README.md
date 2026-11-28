@@ -43,10 +43,10 @@ People often search for these under several names: Landscaping Canberra, Landsca
 
 ### Pavers
 
-- Concrete pavers: minimum 80mm for driveways, minimum 40mm for pedestrian walkways
+- Concrete pavers: minimum 60mm for driveways, minimum 40mm for pedestrian walkways
 - Clay pavers: 230mm x 115mm x 50mm for pedestrian walkways
-- Stone pavers: minimum 40mm for pedestrian walkways
-- Cobblestones: minimum 40mm for driveways and pedestrian walkways
+- Stone pavers: minimum 30mm for pedestrian walkways
+- Cobblestones: minimum 30mm for driveways and pedestrian walkways
 - Recycled pavers, including the Canberra red brick
 
 ### Fences
@@ -95,7 +95,7 @@ JPB Group lists supply and installation or installation only as options within i
 
 ### What thickness of paver is needed for a driveway?
 
-The supplies page lists a minimum of 80mm for concrete pavers on driveways and 40mm for pedestrian walkways. Cobblestones are listed at a minimum of 40mm for driveways and walkways.
+The supplies page lists a minimum of 60mm for concrete pavers on driveways and 40mm for pedestrian walkways. Cobblestones are listed at a minimum of 30mm for driveways and walkways.
 
 ### Which soils are available?
 
